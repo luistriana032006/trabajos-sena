@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto de Ética - Luis Miguel Triana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .circle-container:hover .circle {
+            stroke-width: 3;
+            transition: all 0.3s ease;
+        }
+        .card-hover {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        /* Animación suave para el diagrama */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .animate-diagram {
+            animation: fadeIn 1s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Header / Hero -->
+    <header class="bg-indigo-700 text-white py-16 px-4 shadow-lg">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Relación del Individuo con el Entorno</h1>
+            <p class="text-xl text-indigo-100 font-light">Luis Miguel Triana Rueda • Ingeniería en Desarrollo de Software</p>
+            <div class="mt-6 flex justify-center gap-4">
+                <span class="bg-indigo-600 px-3 py-1 rounded-full text-sm">Iberoamericana</span>
+                <span class="bg-indigo-600 px-3 py-1 rounded-full text-sm">3er Semestre</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-12">
+        
+        <!-- Sección del Diagrama -->
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold text-center mb-10 text-slate-900">Mi Diagrama Bioecológico</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- SVG Diagram -->
+                <div class="animate-diagram">
+                    <svg viewBox="0 0 400 400" class="w-full h-auto drop-shadow-xl">
+                        <!-- Círculo 4: Contexto Amplio -->
+                        <circle cx="200" cy="200" r="180" fill="#E0E7FF" stroke="#818CF8" stroke-width="2" />
+                        <text x="200" y="35" text-anchor="middle" fill="#4338CA" font-size="12" font-weight="bold">CONTEXTO AMPLIO</text>
+                        
+                        <!-- Círculo 3: Entorno Social -->
+                        <circle cx="200" cy="200" r="130" fill="#C7D2FE" stroke="#6366F1" stroke-width="2" />
+                        <text x="200" y="85" text-anchor="middle" fill="#3730A3" font-size="12" font-weight="bold">ENTORNO SOCIAL</text>
+                        
+                        <!-- Círculo 2: Familia -->
+                        <circle cx="200" cy="200" r="85" fill="#A5B4FC" stroke="#4F46E5" stroke-width="2" />
+                        <text x="200" y="130" text-anchor="middle" fill="#312E81" font-size="11" font-weight="bold">FAMILIA</text>
+                        
+                        <!-- Círculo 1: Yo -->
+                        <circle cx="200" cy="200" r="45" fill="#818CF8" stroke="#3730A3" stroke-width="2" />
+                        <text x="200" y="205" text-anchor="middle" fill="white" font-size="14" font-weight="bold">YO</text>
+                    </svg>
+                </div>
+
+                <!-- Leyenda / Detalles -->
+                <div class="space-y-4">
+                    <div class="p-4 bg-white rounded-lg border-l-4 border-indigo-500 shadow-sm">
+                        <h3 class="font-bold text-indigo-700">1. Yo (Núcleo)</h3>
+                        <p class="text-sm text-slate-600">Motivaciones de superación profesional, pasión por la IA (Edge AI), ética en datos y disciplina autodidacta.</p>
+                    </div>
+                    <div class="p-4 bg-white rounded-lg border-l-4 border-indigo-400 shadow-sm">
+                        <h3 class="font-bold text-indigo-600">2. Familia (Inmediato)</h3>
+                        <p class="text-sm text-slate-600">Mi red de apoyo principal, Canela (mi perrita) y mis mentores cercanos en programación.</p>
+                    </div>
+                    <div class="p-4 bg-white rounded-lg border-l-4 border-indigo-300 shadow-sm">
+                        <h3 class="font-bold text-indigo-500">3. Entorno Social / Trabajo</h3>
+                        <p class="text-sm text-slate-600">Comunidad de la Iberoamericana, mis alumnos de tutoría y clientes de Go Athletics.</p>
+                    </div>
+                    <div class="p-4 bg-white rounded-lg border-l-4 border-indigo-200 shadow-sm">
+                        <h3 class="font-bold text-indigo-400">4. Contexto Amplio</h3>
+                        <p class="text-sm text-slate-600">Socorro (Santander), políticas educativas en Colombia y la comunidad global de desarrollo en GitHub.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Preguntas -->
+        <section class="space-y-8">
+            <h2 class="text-3xl font-bold text-center mb-10 text-slate-900">Análisis Ético y Reflexión</h2>
+            
+            <!-- Pregunta 1 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 card-hover">
+                <h3 class="text-lg font-semibold text-indigo-700 mb-3">¿Mis motivaciones, principios y valores determinan cómo me relaciono con otros?</h3>
+                <p class="text-slate-700 leading-relaxed">
+                    Sí. Mis valores rigen cada interacción. Como tutor, mi motivación de ayudar a otros a entender temas complejos como estructuras de datos me obliga a ser paciente. En mi emprendimiento, la honestidad es la base para construir confianza con mis clientes. Mis principios actúan como un filtro para acercarme a los demás con respeto y profesionalismo.
+                </p>
+            </div>
+
+            <!-- Pregunta 2 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 card-hover">
+                <h3 class="text-lg font-semibold text-indigo-700 mb-3">¿En qué plano se encuentran las personas en las que más confío?</h3>
+                <p class="text-slate-700 leading-relaxed">
+                    Se encuentran en el <strong>primer y segundo círculo (Yo y Familia)</strong>. Al ser el primer universitario de mi familia, ellos han sido mi red de apoyo fundamental. También incluyo a mentores que conocen mi proceso desde el inicio; su apoyo moral genera un vínculo de confianza que no se rompe con factores externos.
+                </p>
+            </div>
+
+            <!-- Pregunta 3 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 card-hover">
+                <h3 class="text-lg font-semibold text-indigo-700 mb-3">¿Qué ambientes presentan más problemas o dificultades?</h3>
+                <p class="text-slate-700 leading-relaxed">
+                    Suelen presentarse en el <strong>cuarto círculo (Contexto social y Trabajo externo)</strong>. En el emprendimiento digital, es más difícil establecer confianza ciega por los intereses económicos. Además, equilibrar las exigencias académicas con las externas a veces genera fricciones en la gestión del tiempo.
+                </p>
+            </div>
+
+            <!-- Pregunta 4 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 card-hover">
+                <h3 class="text-lg font-semibold text-indigo-700 mb-3">¿Qué podrías hacer para resolver estas dificultades?</h3>
+                <p class="text-slate-700 leading-relaxed">
+                    La clave es la <strong>comunicación asertiva</strong>. En entornos difíciles, planeo aplicar la ética de transparencia: ser claro con las expectativas. Para fomentar relaciones positivas, busco dedicar tiempo de calidad a mi familia y seguir compartiendo conocimientos como tutor, reforzando lazos de reciprocidad.
+                </p>
+            </div>
+
+            <!-- Pregunta 5 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 card-hover border-l-8 border-l-indigo-500">
+                <h3 class="text-lg font-semibold text-indigo-700 mb-3">¿Considera que la familia colombiana está en crisis?</h3>
+                <p class="text-slate-700 leading-relaxed italic">
+                    "Más que una crisis terminal, es una transición profunda..."
+                </p>
+                <p class="mt-3 text-slate-700">
+                    Desde mi perspectiva, la familia sigue siendo el eje de resiliencia. En mi caso, es el motor que impulsa el ascenso social mediante la educación. La "crisis" se nota en la falta de tiempo por presiones económicas y la brecha digital, pero la familia no desaparece, se reinventa para seguir siendo un apoyo ético.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 px-4 mt-20">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="mb-4">Desarrollado para la asignatura de Ética Profesional</p>
+            <p class="text-sm">&copy; 2024 Luis Miguel Triana Rueda - Socorro, Santander</p>
+            <div class="mt-6">
+                <a href="#" class="text-indigo-400 hover:text-white transition">GitHub Repository</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
